@@ -1,0 +1,68 @@
+# =========================
+# 🔐 ENV FILES (SECRETS)
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# 🗄️ DATABASE FILES / EXPORTS
+# =========================
+*.sql
+*.dump
+*.backup
+
+# =========================
+# 📁 DATA FOLDERS (VERY IMPORTANT)
+# =========================
+data/
+datasets/
+database/
+db/
+uploads/
+download/
+downloads/
+
+# =========================
+# 📊 LOG FILES (can contain queries & info)
+# =========================
+logs/
+*.log
+
+# =========================
+# 🧠 VIRTUAL ENVIRONMENT
+# =========================
+venv/
+env/
+.venv/
+ENV/
+
+# =========================
+# 🧠 PYTHON CACHE
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# 📓 NOTEBOOK CHECKPOINTS
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# 🧑‍💻 IDE FILES
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# 🖥️ OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 📁 STREAMLIT
+# =========================
+.streamlit/

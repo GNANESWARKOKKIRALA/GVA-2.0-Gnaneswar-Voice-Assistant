@@ -1,0 +1,48 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# GVA 2.0 - Requirements
+# Python 3.8+ compatible
+# Install: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Core ──────────────────────────────────────────────────────────────────────
+python-dotenv>=0.21.0          # reads .env file
+
+# ── FREE AI Brain (Groq) ──────────────────────────────────────────────────────
+groq>=0.9.0                    # FREE — get key at console.groq.com
+
+# ── Voice / Speech ────────────────────────────────────────────────────────────
+SpeechRecognition>=3.10.0      # STT — Google Web Speech (free)
+pyttsx3>=2.90                  # TTS — offline, no API needed
+pyaudio>=0.2.13                # microphone input
+
+# ── System Info ───────────────────────────────────────────────────────────────
+psutil>=5.9.0                  # CPU, RAM, disk stats
+
+# ── HTTP (for weather & news plugins) ────────────────────────────────────────
+requests>=2.28.0               # weather + news API calls
+
+# ─────────────────────────────────────────────────────────────────────────────
+# OPTIONAL EXTRAS
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Alternative TTS (better voice quality, needs internet)
+# gTTS>=2.4.0
+# pygame>=2.5.0                # required by gTTS for playback
+
+# Offline STT (no internet needed)
+# openai-whisper>=20231117     # needs: pip install torch first
+# vosk>=0.3.45                 # lightweight offline STT
+
+# ─────────────────────────────────────────────────────────────────────────────
+# SYSTEM PREREQUISITES  (install BEFORE pip install)
+# ─────────────────────────────────────────────────────────────────────────────
+# Windows:
+#   pip install pipwin
+#   pipwin install pyaudio
+#
+# macOS:
+#   brew install portaudio
+#
+# Ubuntu/Linux:
+#   sudo apt-get install portaudio19-dev python3-pyaudio
+# ─────────────────────────────────────────────────────────────────────────────
